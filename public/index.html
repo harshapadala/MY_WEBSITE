@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sri Engineering Works | Office & Massage Chairs Manufacturer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="top-navbar">
+    <div class="container nav-grid">
+      <div class="brand">
+        <h1>Sri Engineering Works</h1>
+        <p>Trusted maker of office, salon & massage chairs (Pan-India)</p>
+      </div>
+      <nav class="main-nav">
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-quote" href="#quote">Request a Quote</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero section" aria-label="hero section">
+      <div class="container hero-grid">
+        <div>
+          <h2>Office Chairs, Salon Chairs & Massage Chairs Across India</h2>
+          <p>Friendly vibes from Sri Engineering Works: Pan-India delivery, value for money, and customer-centric service. Buy direct, customize orders, and insure comfort for your business or home.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#products">Shop Products</a>
+            <a class="btn btn-secondary" href="#quote">Request Bulk Quote</a>
+          </div>
+          <ul class="features-list">
+            <li>✔ Pan-India Delivery</li>
+            <li>✔ Best Prices for Retailers</li>
+            <li>✔ Friendly customer-first service</li>
+            <li>✔ Easy bulk ordering and custom specs</li>
+          </ul>
+        </div>
+        <div class="hero-image">
+          <img src="images/image_1.jpeg" alt="Ergonomic office chair in modern workspace" />
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="section" aria-label="product catalog">
+      <div class="container">
+        <h2>Our Popular Product Range</h2>
+        <p class="section-subtitle">Detailed catalog with real product specs, images, and easy add to cart. Excellent for retailers and direct buyers.</p>
+        <div id="product-grid" class="product-grid"></div>
+      </div>
+    </section>
+
+    <section id="about" class="section about-section">
+      <div class="container about-grid">
+        <div>
+          <h2>Our Story</h2>
+          <p>Sri Engineering Works is a family-owned manufacturer headquartered in India with deep roots in craftsmanship and quality. Since day one, we focused on building ergonomic office chairs, luxurious beauty parlor chairs, and therapeutic massage chairs at value-friendly prices.</p>
+          <p>We serve retailers and end users across India with fast delivery and responsive support at every step: design, customization, dispatch, and aftercare.</p>
+          <ul class="bullet-list">
+            <li><strong>1000+</strong> satisfied clients nationwide</li>
+            <li><strong>50+</strong> cities covered with same-week dispatch</li>
+            <li><strong>Custom design options</strong> for bulk orders</li>
+            <li><strong>ISO 9001</strong> compliant production & quality checks</li>
+          </ul>
+        </div>
+        <div class="about-image">
+          <img src="images/image_2.jpeg" alt="Sri Engineering Works shop floor" />
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section testimonials-section">
+      <div class="container">
+        <h2>Customer Reviews & Testimonials</h2>
+        <div class="testimonial-grid">
+          <article class="testimonial-card">
+            <p>"Fantastic quality and swift delivery to Lucknow. Our beauty parlor chairs are a hit."</p>
+            <h4>Deepa Sharma, Salon Owner</h4>
+          </article>
+          <article class="testimonial-card">
+            <p>"Great value for money. The office chairs are sturdy and our staff love the comfort."</p>
+            <h4>Ravi Kumar, Retail Chain Manager</h4>
+          </article>
+          <article class="testimonial-card">
+            <p>"Bulk booking was simple. The quote was competitive and after-sales support has been excellent."</p>
+            <h4>Anita Jain, Spa Chain CEO</h4>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="quote" class="section quote-section">
+      <div class="container">
+        <h2>Request a Bulk Quote</h2>
+        <p>For bulk orders and custom solutions, share your requirement and we’ll repond with a competitive offer quickly.</p>
+        <form id="quote-form" class="contact-form">
+          <div class="form-grid">
+            <label for="quote-name">Name *</label>
+            <input id="quote-name" type="text" name="name" required />
+            <label for="quote-email">Email *</label>
+            <input id="quote-email" type="email" name="email" required />
+            <label for="quote-phone">Phone *</label>
+            <input id="quote-phone" type="tel" name="phone" required />
+            <label for="quote-company">Company Name</label>
+            <input id="quote-company" type="text" name="company" />
+            <label for="quote-message">Order Details *</label>
+            <textarea id="quote-message" name="message" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Quote Request</button>
+          <p id="quote-success" class="form-success" hidden>Thanks! We’ll contact you within 24 hours with a tailored quote.</p>
+        </form>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container contact-grid">
+        <div>
+          <h2>Contact Us</h2>
+          <p>Reach out for retailer partnerships, product inquiries or custom chair orders.</p>
+          <ul class="contact-meta">
+            <li>📍 Location: Pan-India dispatch support</li>
+            <li>📞 Phone: +91 9391245386</li>
+            <li>📧 Email: padalagoutham014@gmail.com</li>
+          </ul>
+        </div>
+        <form id="contact-form" class="contact-form">
+          <div class="form-grid">
+            <label for="name">Name *</label>
+            <input id="name" type="text" name="name" required />
+            <label for="email">Email *</label>
+            <input id="email" type="email" name="email" required />
+            <label for="phone">Phone *</label>
+            <input id="phone" type="tel" name="phone" required />
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Inquiry</button>
+          <p id="contact-success" class="form-success" hidden>Thank you! Your message has been sent, we will reply shortly.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section cart-section">
+      <div class="container">
+        <h2>Shopping Cart</h2>
+        <div class="cart-wrap">
+          <ul id="cart-items" class="cart-items"></ul>
+          <div class="cart-summary">
+            <p>Total: ₹<span id="cart-total">0</span></p>
+            
+            <form id="checkout-form" class="contact-form" style="display: none; margin-top: 1rem;">
+              <div class="form-grid">
+                <label for="checkout-name">Name *</label>
+                <input id="checkout-name" type="text" name="name" required />
+                <label for="checkout-email">Email *</label>
+                <input id="checkout-email" type="email" name="email" required />
+                <label for="checkout-phone">Phone *</label>
+                <input id="checkout-phone" type="tel" name="phone" required />
+              </div>
+              <button type="submit" class="btn btn-primary" style="margin-top: 1rem;">Confirm & Pay</button>
+            </form>
+            
+            <button id="checkout-btn" class="btn btn-secondary">Checkout</button>
+            <p id="checkout-success" class="form-success" hidden>Order placed successfully! We have received your order details.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Sri Engineering Works</h3>
+        <p>Manufacturer of office chairs, beauty parlor chairs, and massage chairs.</p>
+        <p>Pan-India delivery • Value-driven products • Customer-first service</p>
+      </div>
+      <div>
+        <h4>Quick links</h4>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#quote">Quote</a>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <p>Email: padalagoutham014@gmail.com</p>
+        <p>Phone: +91 9391245386</p>
+      </div>
+    </div>
+    <p class="copyright">© 2026 Sri Engineering Works. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

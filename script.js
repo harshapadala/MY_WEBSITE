@@ -242,7 +242,7 @@ function postForm(formId, successId, endpoint) {
   });
 }
 
-postForm('contact-form', 'contact-success', '/api/contact');
+postForm('contact-form', 'contact-success', 'https://my-website-backend-yf8o.onrender.com/api/contact');
 postForm('quote-form', 'quote-success', '/api/quote');
 
 renderProducts();
